@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    transition: background-color 0.3s;
+    background-color: white;
+}
+h1 {
+    color: #333
+}
+.botoes {
+    margin: 30px;
+}
+button {
+    padding: 15px 30px;
+    margin: 5px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+button:hover {
+    opacity: 0.8;
+}
+#azul {
+    background-color: blue;
+}
+#verde {
+    background-color: green;
+}
+#vermelho {
+    background-color: red;
+}
+#amarelo {
+    background-color: gold;
+}
+#roxo {
+    background-color: purple;
+}
+#reset {
+    background-color: gray;
+}
